@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-11T19:52:27.450918+00:00",
-  "duration_seconds": 62.9,
-  "total_events": 120,
+  "last_run": "2026-12-12T10:23:19.195495+00:00",
+  "duration_seconds": 71.2,
+  "total_events": 21,
   "companies": {
     "enbridge": {
       "status": "ok",
@@ -35,7 +35,7 @@
     },
     "kinder_morgan": {
       "status": "ok",
-      "event_count": 133,
+      "event_count": 0,
       "error": null
     }
   }
