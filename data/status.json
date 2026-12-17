@@ -1,19 +1,19 @@
 {
-  "last_run": "2026-12-16T19:40:20.756261+00:00",
-  "duration_seconds": 49.9,
-  "total_events": 120,
+  "last_run": "2026-12-17T01:06:27.438367+00:00",
+  "duration_seconds": 50.3,
+  "total_events": 122,
   "companies": {
-    "williams": {
-      "status": "ok",
-      "event_count": 0,
-      "error": null
-    },
     "enbridge": {
       "status": "ok",
       "event_count": 0,
       "error": null
     },
     "gasquest": {
+      "status": "ok",
+      "event_count": 0,
+      "error": null
+    },
+    "williams": {
       "status": "ok",
       "event_count": 0,
       "error": null
@@ -35,7 +35,7 @@
     },
     "kinder_morgan": {
       "status": "ok",
-      "event_count": 130,
+      "event_count": 134,
       "error": null
     }
   }
