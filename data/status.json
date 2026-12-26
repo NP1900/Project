@@ -1,19 +1,19 @@
 {
-  "last_run": "2026-12-26T14:16:36.157011+00:00",
-  "duration_seconds": 83.7,
-  "total_events": 119,
+  "last_run": "2026-12-26T18:58:14.162412+00:00",
+  "duration_seconds": 77.2,
+  "total_events": 120,
   "companies": {
     "enbridge": {
       "status": "ok",
       "event_count": 0,
       "error": null
     },
-    "gasquest": {
+    "tc_energy": {
       "status": "ok",
       "event_count": 0,
       "error": null
     },
-    "tc_energy": {
+    "gasquest": {
       "status": "ok",
       "event_count": 0,
       "error": null
@@ -35,7 +35,7 @@
     },
     "kinder_morgan": {
       "status": "ok",
-      "event_count": 129,
+      "event_count": 131,
       "error": null
     }
   }
